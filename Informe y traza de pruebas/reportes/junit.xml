@@ -1,0 +1,311 @@
+<testsuites id="" name="" tests="17" failures="2" skipped="0" errors="0" time="83.43521199999999">
+<testsuite name="practice-form.spec.ts" timestamp="2026-12-07T18:56:39.380Z" hostname="chromium" tests="17" failures="2" skipped="0" time="77.828" errors="0">
+<testcase name="Student Registration Form - DemoQA › TC01 Registro exitoso con todos los campos diligenciados" classname="practice-form.spec.ts" time="6.695">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c3c63-os-los-campos-diligenciados-chromium\attachments\evidencia-01-formulario-inicial-8b4ef4c2a34db6c0cbd43c2a2e0e33d9ed574e10.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c3c63-os-los-campos-diligenciados-chromium\attachments\evidencia-02-formulario-diligenciado-48bfaa567701d59acb48d721b9f2d602f2e5f848.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c3c63-os-los-campos-diligenciados-chromium\attachments\evidencia-03-modal-confirmacion-ccf17d289f6add4f49548d9e834c7edde33a1996.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c3c63-os-los-campos-diligenciados-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c3c63-os-los-campos-diligenciados-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC02 Registro exitoso solo con campos obligatorios" classname="practice-form.spec.ts" time="3.911">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d9829-olo-con-campos-obligatorios-chromium\attachments\evidencia-01-campos-obligatorios-dca0ffc5db5f4a0814259a705c4831d982dff2cb.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d9829-olo-con-campos-obligatorios-chromium\attachments\evidencia-02-modal-confirmacion-0b32c80887406ef64134674b1afedd6d64e61e28.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d9829-olo-con-campos-obligatorios-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d9829-olo-con-campos-obligatorios-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC03 Envio del formulario vacio resalta los campos obligatorios" classname="practice-form.spec.ts" time="3.603">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-4cc29-lta-los-campos-obligatorios-chromium\attachments\evidencia-01-campos-obligatorios-en-rojo-e5af7d5dd34c212df634a6c08db5f7ec5c703fbb.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-4cc29-lta-los-campos-obligatorios-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-4cc29-lta-los-campos-obligatorios-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC04 Email con formato invalido no permite el envio" classname="practice-form.spec.ts" time="4.257">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d0d71-nvalido-no-permite-el-envio-chromium\attachments\evidencia-01-email-invalido-b5bd3432b94f37ff2e4f536c01d91043a31889cd.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d0d71-nvalido-no-permite-el-envio-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d0d71-nvalido-no-permite-el-envio-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC05 Movil con menos de 10 digitos no permite el envio" classname="practice-form.spec.ts" time="3.76">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-e326f-digitos-no-permite-el-envio-chromium\attachments\evidencia-01-movil-incompleto-a77b4b1aa8854b7960e330bbeffe60fe73ac44bd.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-e326f-digitos-no-permite-el-envio-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-e326f-digitos-no-permite-el-envio-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC06 Movil con caracteres no numericos no permite el envio" classname="practice-form.spec.ts" time="3.459">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-3d9f5-mericos-no-permite-el-envio-chromium\attachments\evidencia-01-movil-no-numerico-fb056e2ea4e16a31720a132b94cc8c80da1ddfbf.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-3d9f5-mericos-no-permite-el-envio-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-3d9f5-mericos-no-permite-el-envio-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC07 Movil limita la entrada a maximo 10 caracteres" classname="practice-form.spec.ts" time="3.317">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bc36c-rada-a-maximo-10-caracteres-chromium\attachments\evidencia-01-movil-maximo-10-a6608d977c2a5980b70f388b4b9bc00ce2d841af.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bc36c-rada-a-maximo-10-caracteres-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bc36c-rada-a-maximo-10-caracteres-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC08 Ciudad deshabilitada hasta seleccionar un estado" classname="practice-form.spec.ts" time="3.45">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-43c93-hasta-seleccionar-un-estado-chromium\attachments\evidencia-01-ciudad-deshabilitada-8ea202fff2b3541507dcbf86bb6d779b3d859823.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-43c93-hasta-seleccionar-un-estado-chromium\attachments\evidencia-02-ciudad-habilitada-3cf5a722c3c3c5099ddca6f844bb19b5b55fd1cb.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-43c93-hasta-seleccionar-un-estado-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-43c93-hasta-seleccionar-un-estado-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC09-NCR Ciudades disponibles para el estado NCR" classname="practice-form.spec.ts" time="4.014">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-b58d7-ponibles-para-el-estado-NCR-chromium\attachments\evidencia-01-lista-ciudades-dedbe134d46cd4c70de2895809d2f5bf7e824829.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-b58d7-ponibles-para-el-estado-NCR-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-b58d7-ponibles-para-el-estado-NCR-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC09-UttarPradesh Ciudades disponibles para el estado Uttar Pradesh" classname="practice-form.spec.ts" time="5.198">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bccfa-ara-el-estado-Uttar-Pradesh-chromium\attachments\evidencia-01-lista-ciudades-236848deee15f39c83e1099dd768feae9b91f11b.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bccfa-ara-el-estado-Uttar-Pradesh-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-bccfa-ara-el-estado-Uttar-Pradesh-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC09-Haryana Ciudades disponibles para el estado Haryana" classname="practice-form.spec.ts" time="6.706">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-98f48-bles-para-el-estado-Haryana-chromium\attachments\evidencia-01-lista-ciudades-569bfc5d0971b0b3defc02c0e02536aab07a1b61.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-98f48-bles-para-el-estado-Haryana-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-98f48-bles-para-el-estado-Haryana-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC09-Rajasthan Ciudades disponibles para el estado Rajasthan" classname="practice-form.spec.ts" time="3.513">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-7a9a4-es-para-el-estado-Rajasthan-chromium\attachments\evidencia-01-lista-ciudades-2a61acae08acd64f2eb577a9b93958a5a9879d1c.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-7a9a4-es-para-el-estado-Rajasthan-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-7a9a4-es-para-el-estado-Rajasthan-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC10 Seleccion de fecha de nacimiento con el calendario" classname="practice-form.spec.ts" time="3.277">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-a7ec7-acimiento-con-el-calendario-chromium\attachments\evidencia-01-fecha-seleccionada-1f3d640340cf7c1f83e53db460d914d78ad27fc9.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-a7ec7-acimiento-con-el-calendario-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-a7ec7-acimiento-con-el-calendario-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC11 Validacion de etiquetas y placeholders del formulario" classname="practice-form.spec.ts" time="3.085">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-0a24e-placeholders-del-formulario-chromium\attachments\evidencia-01-etiquetas-2ad270761f7875a4f0a78c40ba7050717a385ab7.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-0a24e-placeholders-del-formulario-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-0a24e-placeholders-del-formulario-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC12 Accesibilidad - los identificadores (id) del formulario son unicos" classname="practice-form.spec.ts" time="3.246">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\attachments\evidencia-01-defecto-ids-duplicados-803c25ee37230164e9fd529c66e02586f1ea1a79.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="IDs duplicados en el formulario: {&quot;subjects-label&quot;:3}" type="expect.toEqual">
+<![CDATA[  [chromium] › practice-form.spec.ts:130:3 › Student Registration Form - DemoQA › TC12 Accesibilidad - los identificadores (id) del formulario son unicos 
+
+    Error: IDs duplicados en el formulario: {"subjects-label":3}
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Object {}
+    + Object {
+    +   "subjects-label": 3,
+    + }
+
+      139 |       await restoreSubjects();
+      140 |     }
+    > 141 |     expect(duplicated, `IDs duplicados en el formulario: ${JSON.stringify(duplicated)}`).toEqual({});
+          |                                                                                          ^
+      142 |   });
+      143 |
+      144 |   test('TC13 Boton Close del modal de confirmacion cierra el modal', async ({ formPage }) => {
+        at C:\Users\jose.padilla\DemoQA\Automatizaci-n-DemoQA-con-Playwright\Informe y traza de pruebas\tests\practice-form.spec.ts:141:90
+
+    attachment #1: evidencia-01-defecto-ids-duplicados (image/png) ─────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\attachments\evidencia-01-defecto-ids-duplicados-803c25ee37230164e9fd529c66e02586f1ea1a79.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\practice-form-Student-Regi-d6999-d-del-formulario-son-unicos-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC13 Boton Close del modal de confirmacion cierra el modal" classname="practice-form.spec.ts" time="10.545">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\attachments\evidencia-01-modal-abierto-eba6a1f8dd6bc2fbd56416a2e39df9d452562011.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\attachments\evidencia-02-defecto-boton-close-no-cierra-9b255f2a65320d4081357a071ada3b7625ea06cc.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="El modal sigue visible tras pulsar el boton &quot;Close&quot;" type="expect.toBeHidden">
+<![CDATA[  [chromium] › practice-form.spec.ts:144:3 › Student Registration Form - DemoQA › TC13 Boton Close del modal de confirmacion cierra el modal 
+
+    Error: El modal sigue visible tras pulsar el boton "Close"
+
+    expect(locator).toBeHidden() failed
+
+    Locator:  locator('#example-modal-sizes-title-lg')
+    Expected: hidden
+    Received: visible
+    Timeout:  3000ms
+
+    Call log:
+      - El modal sigue visible tras pulsar el boton "Close" locator('#example-modal-sizes-title-lg') with timeout 3000ms
+      - waiting for locator('#example-modal-sizes-title-lg')
+        10 × locator resolved to <div class="modal-title h4" id="example-modal-sizes-title-lg">Thanks for submitting the form</div>
+           - unexpected value "visible"
+
+
+      154 |       await restore();
+      155 |     }
+    > 156 |     await expect(formPage.modal.title, 'El modal sigue visible tras pulsar el boton "Close"').toBeHidden({ timeout: 3000 });
+          |                                                                                               ^
+      157 |     await formPage.evidence('modal-cerrado', true);
+      158 |   });
+      159 |
+        at C:\Users\jose.padilla\DemoQA\Automatizaci-n-DemoQA-con-Playwright\Informe y traza de pruebas\tests\practice-form.spec.ts:156:95
+
+    attachment #1: evidencia-01-modal-abierto (image/png) ──────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\attachments\evidencia-01-modal-abierto-eba6a1f8dd6bc2fbd56416a2e39df9d452562011.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: evidencia-02-defecto-boton-close-no-cierra (image/png) ──────────────────────────
+    ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\attachments\evidencia-02-defecto-boton-close-no-cierra-9b255f2a65320d4081357a071ada3b7625ea06cc.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\practice-form-Student-Regi-be6d1-onfirmacion-cierra-el-modal-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Student Registration Form - DemoQA › TC14 Tecla Escape cierra el modal y regresa al formulario" classname="practice-form.spec.ts" time="5.792">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c7fcc-dal-y-regresa-al-formulario-chromium\attachments\evidencia-01-modal-cerrado-con-escape-cece1d0664aaf0d82dc5398f71e402a3ec96d251.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c7fcc-dal-y-regresa-al-formulario-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\practice-form-Student-Regi-c7fcc-dal-y-regresa-al-formulario-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
