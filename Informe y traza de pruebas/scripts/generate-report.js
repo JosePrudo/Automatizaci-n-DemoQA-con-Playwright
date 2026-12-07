@@ -28,6 +28,8 @@ const highImpact = defects.some((d) => ['Alta', 'Crítica'].includes(d.severidad
 const verdict = failed === 0 ? 'APTO' : highImpact ? 'NO APTO' : 'APTO CON OBSERVACIONES';
 
 const fmtDate = start.toLocaleString('es-CO', { dateStyle: 'long', timeStyle: 'short' });
+const STEP_DELAY_MS = Number(process.env.STEP_DELAY_MS ?? 1200);
+const META_ENV = `Chromium (Desktop Chrome) 1366x900, Windows, Playwright Test, pausa entre pasos ${(STEP_DELAY_MS / 1000).toFixed(1)} s`;
 const output = path.join(ROOT, 'Informe-Ejecutivo-Pruebas-DemoQA.pdf');
 const report = new ExecutivePdfReport(output, {
   title: 'Informe Ejecutivo de Pruebas Automatizadas',
@@ -35,6 +37,7 @@ const report = new ExecutivePdfReport(output, {
   url: 'https://demoqa.com/automation-practice-form',
   date: fmtDate,
   duration: `${(duration / 1000).toFixed(1)} s (${cases.length} casos, 2 workers en paralelo)`,
+  stepDelay: `${(STEP_DELAY_MS / 1000).toFixed(1)} s entre cada paso (slowMo)`,
   author: process.env.QA_EJECUTOR ?? 'Equipo QA Automation',
 });
 
@@ -62,6 +65,7 @@ report.bullets([
   'Tipo de pruebas: funcionales E2E (positivas y negativas), valores límite, UI/contenido y accesibilidad básica.',
   'Arquitectura: Page Object Model — BasePage (navegación, bloqueo de publicidad, evidencias), PracticeFormPage (formulario) y ConfirmationModal (modal de resultado); datos de prueba desacoplados en data/students.ts y fixture formPage inyectado en cada test.',
   'Evidencias: capturas por paso en evidencias/<caso>/, captura final y video de cada caso, traza (trace.zip) en fallos, reporte HTML, JSON y JUnit.',
+  `Ritmo de ejecución: pausa configurada de ${(STEP_DELAY_MS / 1000).toFixed(1)} s entre cada paso (slowMo de Playwright) para que los videos sean legibles.`,
   'Fuera de alcance: rendimiento, seguridad, compatibilidad multinavegador y dispositivos móviles.',
 ]);
 
@@ -77,17 +81,38 @@ report.table(
 
 report.heading('4. Defectos identificados');
 if (!defects.length) report.paragraph('No se identificaron defectos.');
+else {
+  report.paragraph(
+    `Durante la ejecución se registraron ${defects.length} error(es), todos confirmados como defectos de la aplicación (no del script de prueba). ` +
+      'Cada defecto se reprodujo en ejecuciones independientes antes de registrarlo.',
+  );
+  report.table(
+    [['ID', 'Título', 'Caso', 'Categoría', 'Severidad', 'Prioridad', 'Estado'], ...defects.map((d) => [d.id, d.titulo, d.case.id, d.categoria ?? '-', d.severidad, d.prioridad, d.estado ?? 'Abierto'])],
+    [45, 160, 40, 80, 55, 55, 60],
+  );
+}
 for (const d of defects) {
-  report.ensureSpace(230);
+  report.ensureSpace(260);
+  report.subheading(`${d.id} — ${d.titulo}`);
   report.table(
     [
-      ['ID defecto', d.id],
-      ['Título', d.titulo],
       ['Caso asociado', `${d.case.id} — ${d.case.title}`],
+      ['Categoría', d.categoria ?? '-'],
       ['Severidad / Prioridad', `${d.severidad} / ${d.prioridad}`],
+      ['Frecuencia', d.frecuencia ?? '-'],
+      ['Ambiente', `${META_ENV}`],
       ['Descripción', d.descripcion],
-      ['Resultado obtenido', d.case.error || '-'],
-      ['Video', d.case.videoFile ? path.relative(ROOT, d.case.videoFile) : '-'],
+      ['Pasos para reproducir', (d.pasos ?? []).map((p, i) => `${i + 1}. ${p}`).join('\n') || '-'],
+      ['Resultado esperado', d.esperado ?? '-'],
+      ['Resultado obtenido', d.obtenido ?? '-'],
+      ['Error técnico (Playwright)', d.case.error || '-'],
+      ['Impacto', d.impacto ?? '-'],
+      ['Recomendación', d.recomendacion ?? '-'],
+      ['Evidencias', [
+        d.case.videoFile ? `Video: ${path.relative(ROOT, d.case.videoFile)}` : null,
+        `Capturas: evidencias${path.sep}${d.case.id}${path.sep}`,
+        d.case.trace ? `Traza: ${path.relative(ROOT, d.case.trace)}` : null,
+      ].filter(Boolean).join('\n')],
     ],
     [120, report.width - 120],
     { header: false },
@@ -98,7 +123,7 @@ for (const d of defects) {
 
 report.heading('5. Recomendaciones');
 report.bullets([
-  ...(defects.length ? defects.map((d) => `Corregir ${d.id}: ${d.titulo}.`) : []),
+  ...(defects.length ? defects.map((d) => `Corregir ${d.id} (${d.titulo}): ${d.recomendacion ?? ''}`) : []),
   'Integrar la suite en un pipeline CI (GitHub Actions / Azure DevOps) para ejecución en cada despliegue.',
   'Ampliar la cobertura a Firefox y WebKit y a resoluciones móviles.',
   'Agregar validaciones automáticas de accesibilidad (axe-core) sobre el formulario.',

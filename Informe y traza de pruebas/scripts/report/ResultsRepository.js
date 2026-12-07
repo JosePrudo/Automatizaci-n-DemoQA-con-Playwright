@@ -26,6 +26,7 @@ class ResultsRepository {
               .map((a) => ({ name: a.name.replace(/^evidencia-/, ''), path: a.path })),
             finalScreenshot: attachments.find((a) => a.name === 'screenshot')?.path,
             video: attachments.find((a) => a.name === 'video')?.path,
+            trace: attachments.find((a) => a.name === 'trace')?.path,
           });
         }
       }

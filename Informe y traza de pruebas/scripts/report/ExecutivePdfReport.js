@@ -21,6 +21,12 @@ class ExecutivePdfReport {
     this.doc.moveDown(0.6).fillColor(COLORS.text).font('Helvetica').fontSize(10);
   }
 
+  subheading(text) {
+    this.ensureSpace(40);
+    this.doc.moveDown(0.3).fillColor(COLORS.fail).font('Helvetica-Bold').fontSize(12).text(text, 50);
+    this.doc.moveDown(0.3).fillColor(COLORS.text).font('Helvetica').fontSize(10);
+  }
+
   paragraph(text, opts = {}) {
     this.doc.fillColor(COLORS.text).font(opts.bold ? 'Helvetica-Bold' : 'Helvetica').fontSize(opts.size ?? 10).text(text, { align: 'justify', ...opts });
     this.doc.moveDown(0.4);
@@ -46,6 +52,7 @@ class ExecutivePdfReport {
         ['Aplicación bajo prueba', this.meta.url],
         ['Fecha de ejecución', this.meta.date],
         ['Duración total', this.meta.duration],
+        ['Pausa entre pasos', this.meta.stepDelay],
         ['Herramienta / Patrón', 'Playwright Test (TypeScript) / Page Object Model'],
         ['Navegador', 'Chromium (Desktop Chrome, 1366x900)'],
         ['Responsable', this.meta.author],

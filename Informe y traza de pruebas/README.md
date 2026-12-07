@@ -26,6 +26,8 @@ npm run test:all                  # limpia, ejecuta y genera el PDF
 npm run report:html               # abre el reporte HTML
 ```
 
+Las pruebas esperan **1,2 s entre cada paso** (`launchOptions.slowMo` en `playwright.config.ts`). Para cambiar la pausa: `$env:STEP_DELAY_MS=500; npm run test:all` (`0` la desactiva).
+
 ## Defectos encontrados en la última ejecución
 
 - **DEF-01 (TC12)** – Las etiquetas *Subjects*, *Hobbies* y *Picture* comparten `id="subjects-label"`.
